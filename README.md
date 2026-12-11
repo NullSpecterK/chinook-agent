@@ -1,7 +1,6 @@
 # AgentChinook — Agente de Análise SQL
 
-**Autor:** Kaiky Yoshio Ono Marins  
-**Categoria:** Python · Agentes de IA · Banco de dados  
+**Categoria:** Python · Agentes de IA · Banco de dados
 **Status:** Protótipo de estudo
 
 ## Visão geral
@@ -30,5 +29,3 @@ O código referencia um arquivo local `Chinook.db`, que não está incluído nes
 ## Material e segurança
 
 O código original está em [MATERIAL-ORIGINAL.txt](./MATERIAL-ORIGINAL.txt). A instrução do agente limita o tipo de consulta solicitado, mas consultas devem ser revisadas e validadas antes de usar dados reais. Configure `NVIDIA_API_KEY` em variável de ambiente.
-
-© 2026 Kaiky Yoshio Ono Marins.
