@@ -40,22 +40,9 @@ def execute_sql(query: str) -> str:
     Utilize apenas SELECT.
     """
     try:
-        print("\n==============================")
-        print("SQL EXECUTADA")
-        print("==============================")
-        print(query)
-
-        resultado = db.run(query)
-
-        print("\n==============================")
-        print("RESULTADO")
-        print("==============================")
-        print(resultado)
-
-        return str(resultado)
-
-    except Exception as e:
-        return f"Error: {str(e)}"
+        return db.run(query)
+    except Exception:
+        return "Consulta recusada ou indisponível."
 
 # ==================================================
 # PROMPT DO AGENTE
