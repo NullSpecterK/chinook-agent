@@ -24,7 +24,7 @@ Agente de IA desenvolvido para responder perguntas sobre o banco de exemplo Chin
 
 ## Banco de dados
 
-O código referencia um arquivo local `Chinook.db`, que não está incluído neste repositório. Disponibilize o banco de exemplo localmente antes de executar.
+Use Python 3.11+ e execute python demo_sql.py para consultar dados fictícios. Rode python -m unittest para os contratos. O estudo em TXT importa o mesmo módulo. Cada consulta usa SQLite em modo de leitura, com limite de 50 linhas, 8192 caracteres e interrupção por tempo.
 
 ## Material e segurança
 

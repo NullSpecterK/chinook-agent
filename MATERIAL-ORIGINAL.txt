@@ -12,7 +12,7 @@ from dataclasses import dataclass
 
 from dotenv import load_dotenv
 from langchain.tools import tool
-from langchain_community.utilities import SQLDatabase
+import demo_sql as db
 from langchain_openai import ChatOpenAI
 from langgraph.prebuilt import create_react_agent
 from langchain_core.messages import HumanMessage
@@ -27,24 +27,7 @@ load_dotenv()
 # BANCO DE DADOS
 # ==================================================
 
-db = SQLDatabase.from_uri("sqlite:///Chinook.db")
-
-# ==================================================
-# CARREGA O ESQUEMA DO BANCO
-# ==================================================
-
-schema = db.get_table_info(
-    table_names=[
-        "Track",
-        "Album",
-        "Artist",
-        "Customer",
-        "Invoice",
-        "InvoiceLine",
-        "Employee",
-        "Genre"
-    ]
-)
+schema = db.SCHEMA
 
 # ==================================================
 # FERRAMENTA SQL
